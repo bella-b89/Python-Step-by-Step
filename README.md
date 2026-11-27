@@ -3,3 +3,4 @@
 # Data Types
 - Integers
 - Floats
+- Slices
